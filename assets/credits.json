@@ -1,0 +1,24 @@
+{
+  "hero": {
+    "src": "assets/img/hero.jpg",
+    "title": "Woman Skin",
+    "creator": "Authentic Stock",
+    "creator_url": "https://www.authentic.co",
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://stocksnap.io/photo/woman-skin-3AECYIAEDE",
+    "source": "stocksnap"
+  },
+  "facial-mascarilla": {
+    "src": "assets/img/facial-mascarilla.jpg",
+    "title": "Facial mask treatment",
+    "creator": "Diego Angel",
+    "creator_url": "https://500px.com/diegoan21",
+    "license": "by",
+    "license_version": "3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0/",
+    "foreign_landing_url": "https://commons.wikimedia.org/w/index.php?curid=71353245",
+    "source": "wikimedia"
+  }
+}
